@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>好吃餐飲 Good Taste Restaurant | 安心美味・現點現做</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 頁首導覽列 (Header & Navigation) -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">好吃餐飲 <span>Good Taste Restaurant</span></a>
+            <nav class="nav-menu">
+                <a href="#about">關於好吃</a>
+                <a href="#menu">特色菜單</a>
+                <a href="#environment">用餐環境</a>
+                <a href="#info">門市與交通</a>
+            </nav>
+            <button class="nav-toggle" aria-label="切換選單">
+                <span></span><span></span><span></span>
+            </button>
+            <a href="#reservation-modal" class="btn btn-primary nav-cta open-modal-btn">線上預約</a>
+        </div>
+    </header>
+
+    <!-- 區塊 1：Hero Banner (主視覺與核心訴求) -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">中式餐飲・特色料理</span>
+                <h1>每一口，都是「真的很好吃」的安心美味</h1>
+                <p>嚴選新鮮食材、少加工現點現做！為附近居民、上班族、學生與家庭打造美味、安心且價格合理的餐點體驗。</p>
+                <div class="hero-buttons">
+                    <a href="#reservation-modal" class="btn btn-primary open-modal-btn">線上預約</a>
+                    <a href="#menu" class="btn btn-secondary">瀏覽特色菜單</a>
+                </div>
+                <div class="hero-features">
+                    <span>✓ 約 40 席座位</span>
+                    <span>✓ 免費 Wi-Fi</span>
+                    <span>✓ 現金與電子支付</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 區塊 2：品牌理念與品質堅持 (About Us) -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>為什麼取名「好吃」？簡單直接的品質堅持</h2>
+                <p class="subtitle">我們的初衷與美味承諾</p>
+            </div>
+            <div class="about-card">
+                <p>好吃餐飲創立的初衷，是希望提供顧客美味、安心又價格合理的餐點。店名「好吃」簡單直接，代表我們對餐點品質的重視，也希望每位顧客用餐後都能留下「真的很好吃」的美好印象。</p>
+                <p>我們嚴選新鮮食材，重視食品安全與餐點品質；堅持現點現做、少加工，提供多樣化餐點與親切服務。同時注重環境整潔與舒適，讓顧客能安心、輕鬆地享受美食。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 區塊 3：特色菜單展示與動態篩選 (Menu & Pricing) -->
+    <section id="menu" class="section menu-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>美味特色菜單</h2>
+                <p class="subtitle">新鮮食材・現點現做</p>
+            </div>
+
+            <!-- 菜單類別篩選頁籤 -->
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">全部餐點</button>
+                <button class="filter-btn" data-filter="main">招牌主餐/套餐</button>
+                <button class="filter-btn" data-filter="snack">輕食拼盤</button>
+                <button class="filter-btn" data-filter="drink">飲料與甜點</button>
+            </div>
+
+            <div class="menu-grid">
+                <div class="menu-card" data-category="main">
+                    <div class="menu-header">
+                        <h3>招牌雞腿飯</h3>
+                        <span class="price">$150</span>
+                    </div>
+                    <p>香嫩雞腿搭配白飯與時蔬</p>
+                </div>
+                <div class="menu-card" data-category="main">
+                    <div class="menu-header">
+                        <h3>香煎豬排套餐</h3>
+                        <span class="price">$160</span>
+                    </div>
+                    <p>香煎豬排搭配白飯、沙拉與配菜</p>
+                </div>
+                <div class="menu-card" data-category="main">
+                    <div class="menu-header">
+                        <h3>經典牛肉麵</h3>
+                        <span class="price">$140</span>
+                    </div>
+                    <p>濃郁湯頭搭配嫩牛肉與麵條</p>
+                </div>
+                <div class="menu-card" data-category="main">
+                    <div class="menu-header">
+                        <h3>招牌炒飯</h3>
+                        <span class="price">$100</span>
+                    </div>
+                    <p>粒粒分明的蛋炒飯搭配新鮮配料</p>
+                </div>
+                <div class="menu-card" data-category="snack">
+                    <div class="menu-header">
+                        <h3>炸雞拼盤</h3>
+                        <span class="price">$180</span>
+                    </div>
+                    <p>酥脆炸雞搭配薯條與沾醬</p>
+                </div>
+                <div class="menu-card" data-category="drink">
+                    <div class="menu-header">
+                        <h3>季節水果茶</h3>
+                        <span class="price">$80</span>
+                    </div>
+                    <p>新鮮水果搭配清爽茶飲</p>
+                </div>
+                <div class="menu-card" data-category="drink">
+                    <div class="menu-header">
+                        <h3>手作甜點</h3>
+                        <span class="price">$90</span>
+                    </div>
+                    <p>每日提供不同特色甜點</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 區塊 4：用餐環境與貼心服務 (Environment & Facilities) -->
+    <section id="environment" class="section environment-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>舒適整潔的用餐環境</h2>
+                <p class="subtitle">放鬆享用美食的最佳空間</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-box">
+                    <h3>約 40 席多元座位區</h3>
+                    <p>設有適合個人用餐、朋友聚餐與家庭用餐的舒適區域。</p>
+                </div>
+                <div class="feature-box">
+                    <h3>貼心設施與服務</h3>
+                    <p>維護整潔舒適環境，全店提供免費 Wi-Fi 與親切熱忱的服務。</p>
+                </div>
+                <div class="feature-box">
+                    <h3>優惠活動與多元支付</h3>
+                    <p>每月推出不同優惠活動與季節限定餐點，支援現金與各大電子支付。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 區塊 5：營業、預約與地圖資訊 (Contact & Google Maps) -->
+    <section id="info" class="section info-section">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <h2>預約與營業資訊</h2>
+                    <p><strong>營業時間：</strong>11:00～21:00（每日營業）</p>
+                    <p><strong>預約專線：</strong>04-1234567</p>
+                    <p><strong>預約與點餐：</strong>提供現場點餐及電話／線上預約服務，每月推出優惠活動與季節限定餐點。</p>
+                    <a href="#reservation-modal" class="btn btn-primary open-modal-btn">開啟線上預約表單</a>
+                </div>
+                <div class="info-card map-card">
+                    <h2>門市地址與 Google 地圖</h2>
+                    <p><strong>門市地址：</strong>台中市西屯區惠中路 100 號</p>
+                    <p><strong>交通與停車：</strong>搭乘公車至附近站牌步行約 5 分鐘抵達，附近設有停車場。</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=台中市西屯區惠中路100號" target="_blank" rel="noopener noreferrer" class="btn btn-secondary nav-link-btn">開啟 Google Maps 導航</a>
+                    
+                    <!-- Google Maps 地圖嵌入 -->
+                    <div class="map-container">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=台中市西屯區惠中路100號&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                            width="100%" 
+                            height="260" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="門市位置地圖">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 線上預約彈出視窗 (Modal) -->
+    <div id="reservation-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>好吃餐飲・線上預約</h2>
+            <p class="modal-desc">台中市西屯區惠中路 100 號 ｜ 專線：04-1234567</p>
+            <form id="booking-form">
+                <div class="form-group">
+                    <label for="guest-name">姓名</label>
+                    <input type="text" id="guest-name" placeholder="請輸入您的姓名" required>
+                </div>
+                <div class="form-group">
+                    <label for="guest-phone">聯絡電話</label>
+                    <input type="tel" id="guest-phone" placeholder="例如：0912-345678" required>
+                </div>
+                <div class="form-group">
+                    <label for="guest-count">預約人數 (約 40 席座位)</label>
+                    <select id="guest-count" required>
+                        <option value="1">1 位 (個人座位區)</option>
+                        <option value="2">2 位 (朋友聚餐區)</option>
+                        <option value="4" selected>4 位 (家庭/團體區)</option>
+                        <option value="6">5-8 位 (大型聚餐)</option>
+                    </select>
+                </div>
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label for="booking-date">預約日期</label>
+                        <input type="date" id="booking-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="booking-time">用餐時間 (11:00-21:00)</label>
+                        <select id="booking-time" required>
+                            <option value="11:30">11:30</option>
+                            <option value="12:00">12:00</option>
+                            <option value="13:00">13:00</option>
+                            <option value="17:30">17:30</option>
+                            <option value="18:30">18:30</option>
+                            <option value="19:30">19:30</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">確認送出預約</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 手機版底部固定行動列 (Sticky Bottom Bar) -->
+    <div class="mobile-sticky-bar">
+        <a href="tel:041234567" class="btn btn-secondary sticky-btn">📞 電話預約</a>
+        <a href="#reservation-modal" class="btn btn-primary sticky-btn open-modal-btn">📅 線上預約</a>
+    </div>
+
+    <!-- 頁尾與權益資訊 (Footer) -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 好吃餐飲 Good Taste Restaurant. All Rights Reserved.</p>
+            <p>美味・安心・價格合理 ｜ 台中市西屯區惠中路 100 號</p>
+        </div>
+    </footer>
+
+    <!-- 載入 JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
